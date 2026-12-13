@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J Archive</title>
+  <meta name="description" content="J Archive — Repositori indeks terpusat karya perangkat keras, sistem tertanam ESP32, dan aplikasi web oleh Dzaki Mulya Widianto (ElectroTools v1, ESP32 Smart Power Strip, HeaderGuard, LinkGuard)." />
+  <meta name="author" content="Dzaki Mulya Widianto" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://j-archive-official.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23ffffff' stroke='%23a2a9b1' stroke-width='2'/><text x='16' y='23' font-family='Georgia, serif' font-size='20' font-weight='bold' text-anchor='middle' fill='%23000000'>J</text></svg>">
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    function loadNextImage(img) {
+      const list = (img.getAttribute("data-fallbacks") || "").split(",").filter(Boolean);
+      const step = parseInt(img.getAttribute("data-step") || "0", 10);
+      if (step < list.length) {
+        img.setAttribute("data-step", step + 1);
+        img.src = list[step];
+      } else {
+        img.onerror = null;
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- TOP HEADER BAR -->
+  <header class="wiki-header">
+    <div class="header-inner">
+      <div class="site-brand">
+        <span class="site-title">J Archive</span>
+        <span class="site-subtitle" data-i18n="siteSubtitle">Repositori Indeks Karya Perangkat Keras &amp; Perangkat Lunak</span>
+      </div>
+      <div class="header-links">
+        <a href="#daftar-proyek" data-i18n="navProjects">Daftar Proyek</a>
+        <a href="#tabel-indeks" data-i18n="navIndex">Tabel Indeks</a>
+        <a href="#kontak" data-i18n="navContact">Kontak</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <div class="wiki-container">
+
+    <!-- BAR PENGATURAN BAHASA -->
+    <div class="lang-bar">
+      <span class="lang-label" data-i18n="langLabel">Bahasa:</span>
+      <button type="button" class="lang-btn active" data-lang="id">Indonesia</button>
+      <span class="lang-sep">|</span>
+      <button type="button" class="lang-btn" data-lang="en">English</button>
+      <span class="lang-sep">|</span>
+      <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+      <span class="lang-sep">|</span>
+      <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+    </div>
+
+    <!-- JUDUL UTAMA -->
+    <h1 class="article-title">J Archive</h1>
+    <div class="article-meta" data-i18n="articleMeta">Katalog terpusat proyek rekayasa elektronika, sistem tertanam, dan aplikasi web</div>
+
+    <!-- CONTENT WRAPPER -->
+    <div class="article-body">
+
+      <!-- INFOBOX DI KANAN -->
+      <aside class="infobox">
+        <div class="infobox-title">J Archive</div>
+        <div class="infobox-emblem">
+          <div class="emblem-letter">J</div>
+          <div class="caption" data-i18n="emblemCaption">Indeks Repositori Proyek Mandiri</div>
+        </div>
+        <table>
+          <tr>
+            <th data-i18n="infoManagerLabel">Pengelola</th>
+            <td><a href="#kontak">Dzaki Mulya Widianto</a></td>
+          </tr>
+          <tr>
+            <th data-i18n="infoFocusLabel">Fokus Bidang</th>
+            <td data-i18n="infoFocusVal">Elektronika, IoT, Web Tools</td>
+          </tr>
+          <tr>
+            <th data-i18n="infoTotalLabel">Total Proyek</th>
+            <td><span id="project-count">4</span> <span data-i18n="infoActiveDomains">Domain Aktif</span></td>
+          </tr>
+          <tr>
+            <th data-i18n="infoStatusLabel">Status Arsip</th>
+            <td data-i18n="infoStatusVal">Aktif &amp; Diperbarui</td>
+          </tr>
+          <tr>
+            <th data-i18n="infoContactLabel">Kontak</th>
+            <td><a href="#kontak" data-i18n="infoSeeLinks">Lihat Tautan</a></td>
+          </tr>
+        </table>
+      </aside>
+
+      <!-- PARAGRAF PEMBUKA -->
+      <p data-i18n-html="introP1">
+        <strong>J Archive</strong> adalah halaman indeks utama yang menghimpun berbagai karya perangkat keras (<em>hardware</em>), sistem mikrokontroler, serta aplikasi berbasis web yang dikembangkan secara mandiri. Setiap proyek dihosting pada domain terpisah untuk menjaga fokus dokumentasi maupun fungsionalitas masing-masing sistem.
+      </p>
+      <p data-i18n="introP2">
+        Pilih tautan domain pada daftar di bawah ini untuk membuka aplikasi secara langsung atau membaca dokumentasi teknis lengkap beserta skematiknya.
+      </p>
+
+      <!-- DAFTAR ISI -->
+      <nav id="toc" class="toc-box">
+        <div class="toc-title">
+          <span data-i18n="tocTitle">Daftar Isi</span>
+          <button id="toc-toggle">[sembunyikan]</button>
+        </div>
+        <ol id="toc-list"></ol>
+      </nav>
+
+      <!-- SECTION 1: DAFTAR PROYEK DENGAN FOTO & DESKRIPSI -->
+      <h2 id="daftar-proyek" data-i18n="sec1Title">1. Daftar Proyek Terpublikasi</h2>
+      <p data-i18n="sec1Intro">
+        Berikut adalah rincian proyek yang telah dipublikasikan beserta tanggal pembuatan, bahasa pemrograman yang digunakan, dan tautan domain aktifnya:
+      </p>
+
+      <div class="project-list">
+
+        <!-- PROYEK 1: ELECTROTOOLS V1 -->
+        <article class="project-entry">
+          <div class="project-thumb" data-caption-key="p1Modal" data-caption="Tampilan Antarmuka ElectroTools v1 (electrotools-v1.vercel.app)">
+            <img 
+              src="assets/ElectroTools.png" 
+              data-fallbacks="ElectroTools.png,assets/ElectroTools.png.png,ElectroTools.png.png,https://placehold.co/320x200/f8f9fa/333333?text=ElectroTools+v1"
+              alt="ElectroTools v1"
+              onerror="loadNextImage(this)">
+          </div>
+          <div class="project-details">
+            <h3 class="project-heading">
+              <a href="https://electrotools-v1.vercel.app" target="_blank" rel="noopener">ElectroTools v1</a>
+              <span class="project-badge" data-i18n="badgeWeb">Web App</span>
+            </h3>
+            <div class="project-domain">
+              <span data-i18n="labelDomain">Domain:</span> <a href="https://electrotools-v1.vercel.app" target="_blank" rel="noopener">electrotools-v1.vercel.app</a>
+            </div>
+            <p class="project-desc" data-i18n="p1Desc">
+              Aplikasi utilitas berbasis web untuk membantu perhitungan teknis elektronika secara cepat dan akurat, mencakup kalkulator komponen dasar hingga kebutuhan perancangan rangkaian.
+            </p>
+            <table class="project-meta-table">
+              <tr>
+                <th data-i18n="labelDate">Tanggal Dibuat</th>
+                <td data-i18n="dateP1">15 November 2026</td>
+              </tr>
+              <tr>
+                <th data-i18n="labelTech">Bahasa / Teknologi</th>
+                <td><code>HTML5</code>, <code>CSS3</code>, <code>JavaScript</code></td>
+              </tr>
+            </table>
+          </div>
+        </article>
+
+        <!-- PROYEK 2: ESP32 SMART POWER STRIP -->
+        <article class="project-entry">
+          <div class="project-thumb" data-caption-key="p2Modal" data-caption="Tampilan Dokumentasi ESP32 Smart Power Strip (esp32powerstrip.vercel.app)">
+            <img 
+              src="assets/ESP32 Powerstrip.png" 
+              data-fallbacks="ESP32 Powerstrip.png,assets/ESP32 Powerstrip.png.png,ESP32 Powerstrip.png.png,https://placehold.co/320x200/f8f9fa/333333?text=ESP32+Smart+Power+Strip"
+              alt="ESP32 Smart Power Strip"
+              onerror="loadNextImage(this)">
+          </div>
+          <div class="project-details">
+            <h3 class="project-heading">
+              <a href="https://esp32powerstrip.vercel.app" target="_blank" rel="noopener">ESP32 Smart Power Strip</a>
+              <span class="project-badge" data-i18n="badgeIot">Hardware / IoT</span>
+            </h3>
+            <div class="project-domain">
+              <span data-i18n="labelDomain">Domain:</span> <a href="https://esp32powerstrip.vercel.app" target="_blank" rel="noopener">esp32powerstrip.vercel.app</a>
+            </div>
+            <p class="project-desc" data-i18n-html="p2Desc">
+              Dokumentasi teknis sistem kendali stopkontak pintar berbasis ESP32 DevKit V1 untuk kontrol beban AC/DC nirkabel. Dilengkapi desain PCB <em>single-layer</em> Autodesk EAGLE, daftar komponen (BOM), serta dukungan 4 bahasa.
+            </p>
+            <table class="project-meta-table">
+              <tr>
+                <th data-i18n="labelDate">Tanggal Dibuat</th>
+                <td data-i18n="dateP2">21 November 2026</td>
+              </tr>
+              <tr>
+                <th data-i18n="labelTech">Bahasa / Teknologi</th>
+                <td><code>HTML5</code>, <code>CSS3</code>, <code>JavaScript</code>, <code>C++ (ESP32)</code>, <code>Autodesk EAGLE</code></td>
+              </tr>
+            </table>
+          </div>
+        </article>
+
+        <!-- PROYEK 3: HEADERGUARD -->
+        <article class="project-entry">
+          <div class="project-thumb" data-caption-key="p3Modal" data-caption="Tampilan Antarmuka HeaderGuard (headguardoffc.vercel.app)">
+            <img 
+              src="assets/HeaderGuard.png" 
+              data-fallbacks="HeaderGuard.png,assets/HeaderGuard.png.png,HeaderGuard.png.png,https://placehold.co/320x200/f8f9fa/333333?text=HeaderGuard"
+              alt="HeaderGuard"
+              onerror="loadNextImage(this)">
+          </div>
+          <div class="project-details">
+            <h3 class="project-heading">
+              <a href="https://headerguardoffc.vercel.app" target="_blank" rel="noopener">HeaderGuard</a>
+              <span class="project-badge" data-i18n="badgeWebSec">Web Security</span>
+            </h3>
+            <div class="project-domain">
+              <span data-i18n="labelDomain">Domain:</span> <a href="https://headerguardoffc.vercel.app" target="_blank" rel="noopener">headerguardoffc.vercel.app</a>
+            </div>
+            <p class="project-desc" data-i18n-html="p3Desc">
+              Aplikasi pemindai dan penganalisis keamanan HTTP Response Headers secara <em>real time</em> untuk mengevaluasi konfigurasi perlindungan web (CSP, HSTS, X-Frame-Options, dan lainnya) beserta sistem penilaian otomatis (A+ hingga F) dan inspeksi header mentah.
+            </p>
+            <table class="project-meta-table">
+              <tr>
+                <th data-i18n="labelDate">Tanggal Dibuat</th>
+                <td data-i18n="dateP3">3 Desember 2026</td>
+              </tr>
+              <tr>
+                <th data-i18n="labelTech">Bahasa / Teknologi</th>
+                <td><code>HTML5</code>, <code>CSS3</code>, <code>JavaScript</code>, <code>Node.js (Serverless)</code></td>
+              </tr>
+            </table>
+          </div>
+        </article>
+
+        <!-- PROYEK 4: LINKGUARD -->
+        <article class="project-entry">
+          <div class="project-thumb" data-caption-key="p4Modal" data-caption="Tampilan Antarmuka LinkGuard (linkguardoffc.vercel.app)">
+            <img 
+              src="assets/LinkGuard.png" 
+              data-fallbacks="LinkGuard.png,assets/LinkGuard.png.png,LinkGuard.png.png,https://placehold.co/320x200/f8f9fa/333333?text=LinkGuard"
+              alt="LinkGuard"
+              onerror="loadNextImage(this)">
+          </div>
+          <div class="project-details">
+            <h3 class="project-heading">
+              <a href="https://linkguardoffc.vercel.app" target="_blank" rel="noopener">LinkGuard</a>
+              <span class="project-badge" data-i18n="badgeWebSec">Web Security</span>
+            </h3>
+            <div class="project-domain">
+              <span data-i18n="labelDomain">Domain:</span> <a href="https://linkguardoffc.vercel.app" target="_blank" rel="noopener">linkguardoffc.vercel.app</a>
+            </div>
+            <p class="project-desc" data-i18n-html="p4Desc">
+              Aplikasi penganalisis tautan phishing dan pelacak rantai <em>redirect</em> HTTP (301/302) secara terisolasi. Dilengkapi deteksi <em>typosquatting</em> (jarak Levenshtein), IDN Homograph, skor risiko heuristik (A+ hingga F), serta proteksi Anti-SSRF.
+            </p>
+            <table class="project-meta-table">
+              <tr>
+                <th data-i18n="labelDate">Tanggal Dibuat</th>
+                <td data-i18n="dateP4">4 Desember 2026</td>
+              </tr>
+              <tr>
+                <th data-i18n="labelTech">Bahasa / Teknologi</th>
+                <td><code>Next.js</code>, <code>React</code>, <code>CSS3</code>, <code>JavaScript</code>, <code>Node.js (Serverless)</code></td>
+              </tr>
+            </table>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- SECTION 2: TABEL INDEKS RINGKAS -->
+      <h2 id="tabel-indeks" data-i18n="sec2Title">2. Tabel Indeks Domain</h2>
+      <p data-i18n="sec2Intro">
+        Ringkasan seluruh tautan proyek untuk akses cepat:
+      </p>
+      <table class="wikitable">
+        <thead>
+          <tr>
+            <th data-i18n="thNo">No.</th>
+            <th data-i18n="thName">Nama Proyek</th>
+            <th data-i18n="thCat">Kategori</th>
+            <th data-i18n="thDate">Tanggal</th>
+            <th data-i18n="thLang">Bahasa Utama</th>
+            <th data-i18n="thDomain">Tautan Domain</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><strong>ElectroTools v1</strong></td>
+            <td data-i18n="catWebApp">Aplikasi Web</td>
+            <td data-i18n="shortDateP1">15 Nov 2026</td>
+            <td>HTML, CSS, JS</td>
+            <td><a href="https://electrotools-v1.vercel.app" target="_blank" rel="noopener">electrotools-v1.vercel.app</a></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>ESP32 Smart Power Strip</strong></td>
+            <td data-i18n="catHwDoc">Dokumentasi Hardware</td>
+            <td data-i18n="shortDateP2">21 Nov 2026</td>
+            <td>HTML, CSS, JS, C++</td>
+            <td><a href="https://esp32powerstrip.vercel.app" target="_blank" rel="noopener">esp32powerstrip.vercel.app</a></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>HeaderGuard</strong></td>
+            <td data-i18n="catWebSec">Keamanan Web</td>
+            <td data-i18n="shortDateP3">3 Des 2026</td>
+            <td>HTML, CSS, JS, Node.js</td>
+            <td><a href="https://headerguardoffc.vercel.app" target="_blank" rel="noopener">headerguardoffc.vercel.app</a></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><strong>LinkGuard</strong></td>
+            <td data-i18n="catWebSec">Keamanan Web</td>
+            <td data-i18n="shortDateP4">4 Des 2026</td>
+            <td>Next.js, React, JS, Node.js</td>
+            <td><a href="https://linkguardoffc.vercel.app" target="_blank" rel="noopener">linkguardoffc.vercel.app</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- SECTION 3: KONTAK -->
+      <h2 id="kontak" data-i18n="sec3Title">3. Pengelola dan Kontak</h2>
+      <div class="author-box">
+        <img 
+          src="assets/dzaki.png" 
+          data-fallbacks="dzaki.png,assets/dzaki.png.png,dzaki.png.png,https://placehold.co/100x100/f8f9fa/333333?text=dzaki.png"
+          alt="Dzaki Mulya Widianto" 
+          class="author-photo" 
+          onerror="loadNextImage(this)">
+        <div class="author-info">
+          <p data-i18n-html="authorBio"><strong>Dzaki Mulya Widianto</strong> — Pengembang proyek perangkat keras dan aplikasi web pada repositori <strong>J Archive</strong>.</p>
+          <ul class="contact-list">
+            <li><strong data-i18n="contactEmail">Email:</strong> <a href="mailto:dzakimw261209@gmail.com">dzakimw261209@gmail.com</a></li>
+            <li><strong data-i18n="contactPhone">Telepon / WhatsApp:</strong> <a href="https://wa.me/6285813573536" target="_blank">+62 858-1357-3536</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/dzakimulyawidianto" target="_blank">linkedin.com/in/dzakimulyawidianto</a></li>
+            <li><strong>Instagram:</strong> <a href="https://www.instagram.com/__dzakimw09" target="_blank">@__dzakimw09</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="wiki-footer">
+    <div class="wiki-container">
+      <p><span data-i18n="footerText">J Archive — Dikelola oleh Dzaki Mulya Widianto. Terakhir diperbarui pada</span> <span id="year"></span>.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX PREVIEW GAMBAR -->
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Preview" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

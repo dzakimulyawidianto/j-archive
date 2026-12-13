@@ -1,0 +1,529 @@
+/* RESET & TIPOGRAFI ENCYCLOPEDIC UI */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6f6f6;
+  color: #202122;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Lato, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+a {
+  color: #3366cc;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #2a4b8d;
+  text-decoration: underline;
+}
+
+code {
+  font-family: "Consolas", "Liberation Mono", Menlo, Courier, monospace;
+  background-color: #f8f9fa;
+  border: 1px solid #eaecf0;
+  padding: 1px 5px;
+  border-radius: 2px;
+  font-size: 0.88em;
+}
+
+/* HEADER */
+.wiki-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #a2a9b1;
+  padding: 12px 20px;
+}
+
+.header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.site-title {
+  font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #000000;
+  margin-right: 10px;
+}
+
+.site-subtitle {
+  font-size: 0.85rem;
+  color: #54595d;
+}
+
+.header-links {
+  display: flex;
+  gap: 16px;
+  font-size: 0.9rem;
+}
+
+/* MAIN PAPER CONTAINER */
+.wiki-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-left: 1px solid #a7d7f9;
+  border-right: 1px solid #a7d7f9;
+  border-bottom: 1px solid #a7d7f9;
+  padding: 18px 36px 44px;
+}
+
+/* BAR PENGATURAN BAHASA */
+.lang-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.84rem;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #eaecf0;
+}
+
+.lang-label {
+  color: #54595d;
+  margin-right: 2px;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #3366cc;
+  font-size: 0.84rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.lang-btn:hover {
+  color: #2a4b8d;
+  text-decoration: underline;
+}
+
+.lang-btn.active {
+  color: #202122;
+  font-weight: bold;
+  cursor: default;
+  text-decoration: none;
+}
+
+.lang-sep {
+  color: #c8ccd1;
+}
+
+/* JUDUL ARTIKEL SERIF */
+.article-title {
+  font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: normal;
+  color: #000000;
+  border-bottom: 1px solid #a2a9b1;
+  padding-bottom: 4px;
+  margin-bottom: 4px;
+}
+
+.article-meta {
+  font-size: 0.82rem;
+  color: #54595d;
+  margin-bottom: 20px;
+}
+
+.article-body p {
+  margin-bottom: 14px;
+}
+
+h2 {
+  font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+  font-size: 1.45rem;
+  font-weight: normal;
+  color: #000000;
+  border-bottom: 1px solid #a2a9b1;
+  padding-bottom: 3px;
+  margin-top: 28px;
+  margin-bottom: 14px;
+  clear: left;
+}
+
+/* INFOBOX KANAN */
+.infobox {
+  float: right;
+  clear: right;
+  width: 285px;
+  margin: 0 0 18px 24px;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  padding: 6px;
+  font-size: 0.88rem;
+}
+
+.infobox-title {
+  background-color: #eaecf0;
+  color: #000000;
+  font-weight: bold;
+  text-align: center;
+  padding: 6px;
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.infobox-emblem {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.emblem-letter {
+  width: 100%;
+  height: 110px;
+  background-color: #ffffff;
+  border: 1px solid #c8ccd1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+  font-size: 4rem;
+  font-weight: bold;
+  color: #202122;
+}
+
+.infobox-emblem .caption {
+  font-size: 0.8rem;
+  color: #54595d;
+  margin-top: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.infobox th,
+.infobox td {
+  padding: 5px 6px;
+  vertical-align: top;
+  text-align: left;
+  border-top: 1px solid #eaecf0;
+}
+
+.infobox th {
+  width: 42%;
+  color: #202122;
+}
+
+/* TABLE OF CONTENTS */
+.toc-box {
+  display: inline-block;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  padding: 10px 16px;
+  margin: 6px 0 18px 0;
+  min-width: 230px;
+  font-size: 0.9rem;
+}
+
+.toc-title {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.toc-title button {
+  background: none;
+  border: none;
+  color: #3366cc;
+  font-size: 0.82rem;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+.toc-title button:hover {
+  text-decoration: underline;
+}
+
+#toc-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+#toc-list.hidden {
+  display: none;
+}
+
+#toc-list li {
+  margin-bottom: 3px;
+}
+
+/* DAFTAR PROYEK BERGAYA ENCYCLOPEDIC ENTRY */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 14px 0 22px;
+  clear: both;
+}
+
+.project-entry {
+  display: flex;
+  gap: 18px;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  padding: 14px;
+}
+
+.project-thumb {
+  width: 240px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.project-thumb img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  background-color: #ffffff;
+  border: 1px solid #c8ccd1;
+  display: block;
+}
+
+.project-thumb:hover img {
+  border-color: #3366cc;
+}
+
+.project-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.project-heading {
+  font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-badge {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.75rem;
+  font-weight: normal;
+  background-color: #eaecf0;
+  border: 1px solid #c8ccd1;
+  color: #202122;
+  padding: 1px 7px;
+  border-radius: 2px;
+}
+
+.project-domain {
+  font-size: 0.85rem;
+  color: #54595d;
+  margin-bottom: 8px;
+  word-break: break-all;
+}
+
+.project-desc {
+  font-size: 0.93rem;
+  margin-bottom: 10px !important;
+}
+
+.project-meta-table {
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  background-color: #ffffff;
+  border: 1px solid #eaecf0;
+  width: 100%;
+}
+
+.project-meta-table th,
+.project-meta-table td {
+  padding: 4px 10px;
+  border: 1px solid #eaecf0;
+  text-align: left;
+}
+
+.project-meta-table th {
+  width: 155px;
+  background-color: #f8f9fa;
+  color: #202122;
+}
+
+/* WIKITABLE */
+.wikitable {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 20px;
+  background-color: #f8f9fa;
+  font-size: 0.9rem;
+}
+
+.wikitable th,
+.wikitable td {
+  border: 1px solid #a2a9b1;
+  padding: 7px 10px;
+  text-align: left;
+}
+
+.wikitable th {
+  background-color: #eaecf0;
+  font-weight: bold;
+}
+
+.wikitable tr:nth-child(even) td {
+  background-color: #ffffff;
+}
+
+/* AUTHOR & CONTACT BOX (IDENTIK DENGAN WEB ESP32 SMART POWER STRIP) */
+.author-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  padding: 14px;
+  margin-top: 12px;
+}
+
+.author-photo {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border: 1px solid #a2a9b1;
+  background-color: #ffffff;
+  flex-shrink: 0;
+}
+
+.author-info {
+  min-width: 0;
+  width: 100%;
+}
+
+.author-info p {
+  margin-bottom: 8px;
+}
+
+.contact-list {
+  margin: 0 0 0 18px !important;
+  font-size: 0.92rem;
+}
+
+.contact-list li {
+  margin-bottom: 4px;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.contact-list a {
+  color: #3366cc;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+.wiki-footer {
+  background-color: #f6f6f6;
+  font-size: 0.82rem;
+  color: #54595d;
+}
+
+.wiki-footer .wiki-container {
+  background: transparent;
+  border: none;
+  padding: 16px 36px 28px;
+}
+
+/* LIGHTBOX MODAL */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 92%;
+  max-height: 80vh;
+  background: #ffffff;
+  padding: 6px;
+  border: 1px solid #a2a9b1;
+}
+
+.lightbox p {
+  color: #ffffff;
+  margin-top: 10px;
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  color: #ffffff;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px) {
+  .wiki-container {
+    padding: 14px 16px 32px;
+    border-left: none;
+    border-right: none;
+  }
+
+  .lang-bar {
+    justify-content: flex-start;
+  }
+
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 20px 0;
+  }
+
+  .project-entry {
+    flex-direction: column;
+  }
+
+  .project-thumb {
+    width: 100%;
+  }
+
+  .project-thumb img {
+    height: 180px;
+  }
+
+  .wikitable {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .author-box {
+    flex-direction: column;
+  }
+}
